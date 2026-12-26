@@ -1,0 +1,25 @@
+Joblane
+Copyright (c) 2026 Joblane contributors
+Joblane's own code is provided under the MIT license in LICENSE.
+
+Dependencies retain their own licenses and copyright notices. docs/third-party.txt
+lists every Cargo.lock crate, selected license, upstream source and full notice
+file. docs/licenses/ retains the full texts, including mandatory combined terms.
+The same notices are embedded at /terminal/licenses.txt in the running app.
+
+xterm.js 5.5.0 and addon-fit 0.10.0 are MIT; src/ui/xterm/ retains their
+licenses and exact version/hash pins. The pdf-extract 0.12.1 MIT notice is
+retained; src/pdf_compat.rs is Joblane's input-side compatibility patch.
+No full dependency source, browser, Tailscale or AI CLI is vendored.
+Development-only npm dependencies are listed in package-lock.json.
+
+ai-job-search (MIT), Copyright (c) 2026 Mads Lorentzen
+https://github.com/MadsLorentzen/ai-job-search @0f6480d
+Ported ATS host list, page-layout thresholds, date-dash heuristics and advisory
+language/permit verdict tiers, per-question answer workflow and application
+tracking vocabulary, deadline urgency, quiet-application sweep, stage-reached
+funnel and rejection rate, English recruiter-reply signals and conflict rule,
+follow-up cadence, interview document-consistency and evidence-first terminal rules;
+the German reply phrases are original. The stable job_key helper and its parity
+tests are ported from tools/job_key.py and tests/test_job_key.py. The full MIT
+notice is retained in docs/licenses/ and embedded in the executable; docs/third-party.txt identifies the notice file.

@@ -1,0 +1,4 @@
+# Core dependencies (all modules fall back gracefully to Python stdlib where possible)
+PyYAML>=6.0.1
+httpx>=0.27.0
+pypdf>=5.0.0

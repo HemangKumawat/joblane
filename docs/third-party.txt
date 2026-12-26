@@ -1,0 +1,287 @@
+THIRD-PARTY INVENTORY
+Every Cargo.lock crate, including target-specific and build dependencies.
+MIT is selected where offered. Mandatory additional licenses remain applicable.
+License texts retain upstream notices. Paths below are relative to docs/.
+No dependency source or AI CLI is vendored. See licensing.txt for details.
+
+adler2 2.0.1 | declared: 0BSD OR MIT OR Apache-2.0 | selected: MIT | https://github.com/oyvindln/adler2 | licenses/861399f8c21c042b110517e7.txt, licenses/8ada45cd9f843acf64e4722a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+adobe-cmap-parser 0.4.1 | declared: MIT | selected: MIT | https://github.com/jrmuizel/adobe-cmap-parser | licenses/6a6c7c048efce8b428e5dcd4.txt
+aes 0.8.4 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/block-ciphers | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/f7e8ab639afef15573680c97.txt
+aho-corasick 1.1.5 | declared: Unlicense OR MIT | selected: MIT | https://github.com/BurntSushi/aho-corasick | licenses/01c266bced4a434da0051174.txt, licenses/0f96a83840e146e43c0ec96a.txt, licenses/7e12e5df4bae12cb21581ba1.txt
+allocator-api2 0.2.21 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/zakarumych/allocator-api2 | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+ambient-authority 0.0.2 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/sunfishcode/ambient-authority | licenses/d00d6d48df2db6f91e4ca9c6.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+anyhow 1.0.104 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/anyhow | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+atoi 2.0.0 | declared: MIT | selected: MIT | https://github.com/pacman82/atoi-rs | licenses/afb11426e09da40a1ae4f8fa.txt
+atomic-waker 1.1.2 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/smol-rs/atomic-waker | licenses/a60eea817514531668d7e007.txt, licenses/23f18e03dc49df91622fe2a7.txt, licenses/6226d0632e2e1a80c23597e9.txt
+autocfg 1.5.1 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/cuviper/autocfg | licenses/a60eea817514531668d7e007.txt, licenses/27995d58ad5c1145c1a8cd86.txt
+axum 0.8.9 | declared: MIT | selected: MIT | https://github.com/tokio-rs/axum | licenses/6a13bc24a100a6812f053879.txt
+axum-core 0.5.6 | declared: MIT | selected: MIT | https://github.com/tokio-rs/axum | licenses/008c87afcd2e626eaf564093.txt
+base64 0.22.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/marshallpierce/rust-base64 | licenses/a60eea817514531668d7e007.txt, licenses/0dd882e53de11566d50f8e8e.txt
+base64 0.23.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/marshallpierce/rust-base64 | licenses/a60eea817514531668d7e007.txt, licenses/ab499c75a0f0da8e0fe83bf9.txt
+bitflags 1.3.2 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/bitflags/bitflags | licenses/a60eea817514531668d7e007.txt, licenses/6485b8ed310d3f0340bf1ad1.txt
+bitflags 2.13.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/bitflags/bitflags | licenses/a60eea817514531668d7e007.txt, licenses/6485b8ed310d3f0340bf1ad1.txt
+block-buffer 0.10.4 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/utils | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/d5c22aa3118d240e877ad41c.txt
+block-padding 0.3.3 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/utils | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/d5c22aa3118d240e877ad41c.txt
+bumpalo 3.20.3 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/fitzgen/bumpalo | licenses/a60eea817514531668d7e007.txt, licenses/65f94e99ddaf4f5d1782a6da.txt
+bytes 1.12.1 | declared: MIT | selected: MIT | https://github.com/tokio-rs/bytes | licenses/45f522cacecb1023856e46df.txt
+cap-fs-ext 4.0.2 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/bytecodealliance/cap-std | licenses/5b3d8a674979e158328c57f5.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+cap-primitives 4.0.3 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/bytecodealliance/cap-std | licenses/a8799c2a07dabcb8d52481f8.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+cap-std 4.0.2 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/bytecodealliance/cap-std | licenses/6b1691fdee3b03c3946696a7.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+cbc 0.1.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/block-modes | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/63af4bea227c94d021e99427.txt
+cc 1.8.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/cc-rs | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+cff-parser 0.2.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/jrmuizel/cff-parser | licenses/a60eea817514531668d7e007.txt, licenses/f3c9fe731c701ed77fd5fbaa.txt
+cfg-if 1.0.5 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/cfg-if | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+cfg_aliases 0.1.1 | declared: MIT | selected: MIT | https://github.com/katharostech/cfg_aliases | licenses/31b94860253d8ec7b4529f51.txt, licenses/1e2b7ade3fb228130408b999.txt
+cfg_aliases 0.2.2 | declared: MIT | selected: MIT | https://github.com/katharostech/cfg_aliases | licenses/31b94860253d8ec7b4529f51.txt, licenses/1e2b7ade3fb228130408b999.txt
+chacha20 0.10.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/stream-ciphers | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/b8c6939380a400f53e11923d.txt
+cipher 0.4.4 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/traits | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/5c7bd92d1f096f12203dc1b6.txt
+core_detect 1.0.0 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/thomcc/core_detect | licenses/769f80b5bcb42ed0af4e4d2f.txt, licenses/8569ebf6bf52937b961d9c9c.txt
+cpufeatures 0.2.17 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/utils | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/ae9baa7beea910273c2f384c.txt
+cpufeatures 0.3.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/utils | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/73b9dc2e79c7308998dd3029.txt
+crc 3.4.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/mrhooray/crc-rs.git | licenses/470355a7eed93fcc4281ec2e.txt, licenses/3488679340a49ecc34d342c4.txt
+crc-catalog 2.5.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/akhilles/crc-catalog.git | licenses/d3cdb764b98283ee7c3a3cea.txt, licenses/5ef8fcfb6cccec8fcae043c8.txt
+crc32fast 1.5.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/srijs/rust-crc32fast | licenses/c6596eb7be8581c18be736c8.txt, licenses/61d383b05b87d78f94d2937e.txt
+crossbeam-queue 0.3.14 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/crossbeam-rs/crossbeam | licenses/a60eea817514531668d7e007.txt, licenses/5734ed989dfca1f625b40281.txt
+crossbeam-utils 0.8.23 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/crossbeam-rs/crossbeam | licenses/a60eea817514531668d7e007.txt, licenses/5734ed989dfca1f625b40281.txt
+crypto-common 0.1.7 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/traits | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/3521672491a3479422d5fe1a.txt
+data-encoding 2.11.1 | declared: MIT | selected: MIT | https://github.com/ia0/data-encoding | licenses/b68ad1a3367b825447089e1f.txt
+digest 0.10.7 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/traits | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/9e0dfd2dd4173a530e238cb6.txt
+displaydoc 0.2.7 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/yaahc/displaydoc | licenses/a60eea817514531668d7e007.txt, licenses/23f18e03dc49df91622fe2a7.txt
+dotenvy 0.15.7 | declared: MIT | selected: MIT | https://github.com/allan2/dotenvy | licenses/37653ea50ac84bb5e93bf59d.txt
+downcast-rs 1.2.1 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/marcianx/downcast-rs | licenses/8173d5c29b4f956d532781d2.txt, licenses/fb252fecf98d9af8f1d9201c.txt
+ecb 0.1.2 | declared: MIT | selected: MIT | https://github.com/magic-akari/ecb | licenses/305f0f8f4db8470887a8819b.txt
+either 1.19.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rayon-rs/either | licenses/a60eea817514531668d7e007.txt, licenses/7576269ea71f767b99297934.txt
+encoding_rs 0.8.42 | declared: (Apache-2.0 OR MIT) AND BSD-3-Clause | selected: MIT AND BSD-3-Clause | https://github.com/hsivonen/encoding_rs | licenses/11789f45bb180841cd362a5e.txt, licenses/cfc7749b96f63bd31c3c42b5.txt, licenses/3fa4ca83dcc9237839b1bdeb.txt, licenses/838118388fe5c2e7f1dbbaee.txt
+equivalent 1.0.3 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/indexmap-rs/equivalent | licenses/a60eea817514531668d7e007.txt, licenses/7365cc8878a1d7ce155a58c4.txt
+errno 0.3.14 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/lambda-fairy/rust-errno | licenses/a60eea817514531668d7e007.txt, licenses/8764a597675778ddfd4e25f8.txt
+euclid 0.20.14 | declared: MIT / Apache-2.0 | selected: MIT | https://github.com/servo/euclid | licenses/ec82b96487e9e778ee610c7a.txt, licenses/a60eea817514531668d7e007.txt, licenses/62065228e42caebca7e7d7db.txt
+event-listener 5.4.2 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/smol-rs/event-listener | licenses/a60eea817514531668d7e007.txt, licenses/23f18e03dc49df91622fe2a7.txt
+filedescriptor 0.8.3 | declared: MIT | selected: MIT | https://github.com/wezterm/wezterm | licenses/191c46fcf52061382b1c51a7.txt
+find-msvc-tools 0.1.14 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/cc-rs | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+flate2 1.1.10 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/flate2-rs | licenses/a60eea817514531668d7e007.txt, licenses/025436edff4cfcdde17a5811.txt
+flume 0.12.0 | declared: Apache-2.0/MIT | selected: MIT | https://github.com/zesterer/flume | licenses/d8621ec2eee5b9ca3c65f849.txt, licenses/30fefc3a7d6a004154185829.txt
+foldhash 0.2.0 | declared: Zlib | selected: Zlib | https://github.com/orlp/foldhash | licenses/b1181a40b2a7b25cf66fd014.txt
+form_urlencoded 1.2.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/servo/rust-url | licenses/a60eea817514531668d7e007.txt, licenses/20c7855c364d57ea4c97889a.txt
+fs-set-times 0.20.3 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/bytecodealliance/fs-set-times | licenses/e196ffeb5ab101e9ec8bbe39.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+futures-channel 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/futures-rs | licenses/275c491d6d1160553c32fd61.txt, licenses/6652c868f35dfe5e8ef63681.txt
+futures-core 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/futures-rs | licenses/275c491d6d1160553c32fd61.txt, licenses/6652c868f35dfe5e8ef63681.txt
+futures-executor 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/futures-rs | licenses/275c491d6d1160553c32fd61.txt, licenses/6652c868f35dfe5e8ef63681.txt
+futures-intrusive 0.5.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/Matthias247/futures-intrusive | licenses/4618209e13998293f8250572.txt, licenses/161c4bcb09e94e97cf5d9171.txt
+futures-io 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/futures-rs | licenses/275c491d6d1160553c32fd61.txt, licenses/6652c868f35dfe5e8ef63681.txt
+futures-macro 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/futures-rs | licenses/275c491d6d1160553c32fd61.txt, licenses/6652c868f35dfe5e8ef63681.txt
+futures-sink 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/futures-rs | licenses/275c491d6d1160553c32fd61.txt, licenses/6652c868f35dfe5e8ef63681.txt
+futures-task 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/futures-rs | licenses/275c491d6d1160553c32fd61.txt, licenses/6652c868f35dfe5e8ef63681.txt
+futures-util 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/futures-rs | licenses/275c491d6d1160553c32fd61.txt, licenses/6652c868f35dfe5e8ef63681.txt
+generic-array 0.14.7 | declared: MIT | selected: MIT | https://github.com/fizyk20/generic-array.git | licenses/ad4fcfaf8d5b12b97409c137.txt
+getrandom 0.2.17 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/getrandom | licenses/aaff376532ea30a0cd5330b9.txt, licenses/42fa16951ce7f24b5a467a40.txt
+getrandom 0.3.4 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/getrandom | licenses/aaff376532ea30a0cd5330b9.txt, licenses/29e9fe5074bd27e0e5d5d110.txt
+getrandom 0.4.3 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/getrandom | licenses/aaff376532ea30a0cd5330b9.txt, licenses/523a42c25d245dde9c015f88.txt
+hashbrown 0.16.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/hashbrown | licenses/a60eea817514531668d7e007.txt, licenses/ff8f68cb076caf8cefe7a643.txt
+hashbrown 0.17.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/hashbrown | licenses/a60eea817514531668d7e007.txt, licenses/ff8f68cb076caf8cefe7a643.txt
+hashlink 0.11.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/djc/hashlink | licenses/c144680885b29e4719e2a51f.txt, licenses/e915669a595b11a200873df8.txt
+heck 0.5.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/withoutboats/heck | licenses/a60eea817514531668d7e007.txt, licenses/7b63ecd5f1902af1b6372994.txt
+hex 0.4.3 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/KokaKiwi/rust-hex | licenses/c6596eb7be8581c18be736c8.txt, licenses/f7bdb3426d045cd50efd4953.txt
+http 1.5.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/hyperium/http | licenses/8bb1b50b0e5c9399ae33bd35.txt, licenses/dc91f8200e4b2a1f9261035d.txt
+http-body 1.1.0 | declared: MIT | selected: MIT | https://github.com/hyperium/http-body | licenses/248378d0a3383c173fb925f1.txt
+http-body-util 0.1.5 | declared: MIT | selected: MIT | https://github.com/hyperium/http-body | licenses/248378d0a3383c173fb925f1.txt
+httparse 1.10.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/seanmonstar/httparse | licenses/a60eea817514531668d7e007.txt, licenses/391a5396cec6230bfabd4ef4.txt
+httpdate 1.0.3 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/pyfisch/httpdate | licenses/4d10fe5f3aa176b05b229a24.txt, licenses/934887691e05d69d7c86ad3f.txt
+hyper 1.12.0 | declared: MIT | selected: MIT | https://github.com/hyperium/hyper | licenses/2d01890414494742ba4a509f.txt
+hyper-rustls 0.27.10 | declared: Apache-2.0 OR ISC OR MIT | selected: MIT | https://github.com/rustls/hyper-rustls | licenses/a60eea817514531668d7e007.txt, licenses/7cfafc877eccc46c0e346ccb.txt, licenses/709e3175b4212f7b13aa9397.txt
+hyper-util 0.1.21 | declared: MIT | selected: MIT | https://github.com/hyperium/hyper-util | licenses/9e0a97848ea543aef745c98e.txt
+icu_collections 2.3.0 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+icu_locale_core 2.3.0 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+icu_normalizer 2.3.0 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+icu_normalizer_data 2.3.0 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+icu_properties 2.3.0 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+icu_properties_data 2.3.0 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+icu_provider 2.3.1 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+idna 1.1.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/servo/rust-url/ | licenses/a60eea817514531668d7e007.txt, licenses/b38f11f6096706e6de553dab.txt
+idna_adapter 1.2.2 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/hsivonen/idna_adapter | licenses/a60eea817514531668d7e007.txt, licenses/8b43ce8accd61e9d370b5ca9.txt
+indexmap 2.14.2 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/indexmap-rs/indexmap | licenses/a60eea817514531668d7e007.txt, licenses/ecc269ef87fd38a1d98e30bf.txt
+inout 0.1.4 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/utils | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/304b898acad7f02e03d6d883.txt
+io-extras 0.19.0 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/sunfishcode/io-extras | licenses/f0c1d22de8bd3b776a40f269.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+io-lifetimes 2.0.4 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/sunfishcode/io-lifetimes | licenses/495c30b45120f8af07cfa26e.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+io-lifetimes 3.0.1 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/sunfishcode/io-lifetimes | licenses/495c30b45120f8af07cfa26e.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+ipnet 2.12.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/krisprice/ipnet | licenses/87d9feb9238c6bd8e0024fc4.txt, licenses/47dc9ff29128ddfb4d6a0435.txt
+itoa 1.0.18 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/itoa | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+js-sys 0.3.106 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+lazy_static 1.5.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang-nursery/lazy-static.rs | licenses/a60eea817514531668d7e007.txt, licenses/23f18e03dc49df91622fe2a7.txt
+libc 0.2.190 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/libc | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/123a331b5dbf04c30097fa43.txt
+libsqlite3-sys 0.37.0 | declared: MIT | selected: MIT | https://github.com/rusqlite/rusqlite | licenses/c10c1f27337546471e5f7e4e.txt, licenses/ea4fcb309f14a22065e1ea45.txt
+linux-raw-sys 0.12.1 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/sunfishcode/linux-raw-sys | licenses/3290ae0fbc9ddb77d2239121.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+litemap 0.8.3 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+lock_api 0.4.14 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/Amanieu/parking_lot | licenses/a60eea817514531668d7e007.txt, licenses/c9a75f18b9ab2927829a208f.txt
+log 0.4.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/log | licenses/a60eea817514531668d7e007.txt, licenses/6485b8ed310d3f0340bf1ad1.txt
+lopdf 0.42.0 | declared: MIT | selected: MIT | https://github.com/J-F-Liu/lopdf.git | licenses/2fb01e6708ea9d53e8b7e74b.txt
+lru-slab 0.1.3 | declared: MIT OR Apache-2.0 OR Zlib | selected: MIT | https://github.com/Ralith/lru-slab | licenses/cfc7749b96f63bd31c3c42b5.txt, licenses/1466d9b4f3a59bb8997fc8d5.txt, licenses/09785877275ffada6c371b65.txt
+matchit 0.8.4 | declared: MIT AND BSD-3-Clause | selected: MIT AND BSD-3-Clause | https://github.com/ibraheemdev/matchit | licenses/de701d0618d694feb1af90f0.txt, licenses/162ce11ad71338d0a0c6ebaf.txt
+maybe-owned 0.3.4 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rustonaut/maybe-owned | licenses/aecc100d0547aa3bcbe04bcf.txt, licenses/ef2b3bbd7b718a7881253226.txt
+md-5 0.10.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/hashes | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/b4eb00df6e2a4d22518fcaa6.txt
+memchr 2.8.3 | declared: Unlicense OR MIT | selected: MIT | https://github.com/BurntSushi/memchr | licenses/01c266bced4a434da0051174.txt, licenses/0f96a83840e146e43c0ec96a.txt, licenses/7e12e5df4bae12cb21581ba1.txt
+mime 0.3.17 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/hyperium/mime | licenses/a60eea817514531668d7e007.txt, licenses/df9cfd06d8a44d9a671eadd3.txt
+miniz_oxide 0.9.1 | declared: MIT OR Zlib OR Apache-2.0 | selected: MIT | https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide | licenses/4108245a1f2df9d4e94df8ab.txt, licenses/0d542e0c8804e39aa7f37eb0.txt, licenses/799e9ca9d179295ef372f25d.txt, licenses/0a54e647fe54104658b5e563.txt
+mio 1.2.4 | declared: MIT | selected: MIT | https://github.com/tokio-rs/mio | licenses/07919255c7e04793d8ea760d.txt
+multiversion_no_op 1.0.0 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/hsivonen/multiversion_no_op | licenses/d2a809eafabba137f508bea1.txt, licenses/cfc7749b96f63bd31c3c42b5.txt, licenses/3fa4ca83dcc9237839b1bdeb.txt
+nix 0.28.0 | declared: MIT | selected: MIT | https://github.com/nix-rust/nix | licenses/66e3ee1fa7f909ad3c612d55.txt
+nix 0.31.3 | declared: MIT | selected: MIT | https://github.com/nix-rust/nix | licenses/66e3ee1fa7f909ad3c612d55.txt
+nom 8.0.0 | declared: MIT | selected: MIT | https://github.com/rust-bakery/nom | licenses/4dbda04344456f09a7a58814.txt
+num-traits 0.2.19 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-num/num-traits | licenses/a60eea817514531668d7e007.txt, licenses/6485b8ed310d3f0340bf1ad1.txt
+once_cell 1.21.4 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/matklad/once_cell | licenses/a60eea817514531668d7e007.txt, licenses/23f18e03dc49df91622fe2a7.txt
+parking 2.2.1 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/smol-rs/parking | licenses/a60eea817514531668d7e007.txt, licenses/23f18e03dc49df91622fe2a7.txt, licenses/9a6d7a3c1b8edcc706c4b6c3.txt
+parking_lot 0.12.5 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/Amanieu/parking_lot | licenses/a60eea817514531668d7e007.txt, licenses/c9a75f18b9ab2927829a208f.txt
+parking_lot_core 0.9.12 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/Amanieu/parking_lot | licenses/a60eea817514531668d7e007.txt, licenses/c9a75f18b9ab2927829a208f.txt
+pdf-extract 0.12.1 | declared: MIT | selected: MIT | https://github.com/jrmuizel/pdf-extract | licenses/6a6c7c048efce8b428e5dcd4.txt
+percent-encoding 2.3.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/servo/rust-url/ | licenses/a60eea817514531668d7e007.txt, licenses/b38f11f6096706e6de553dab.txt
+pin-project-lite 0.2.17 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/taiki-e/pin-project-lite | licenses/0d542e0c8804e39aa7f37eb0.txt, licenses/23f18e03dc49df91622fe2a7.txt
+pkg-config 0.3.34 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/pkg-config-rs | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+pom 1.1.0 | declared: MIT | selected: MIT | https://github.com/J-F-Liu/pom.git | licenses/2fb01e6708ea9d53e8b7e74b.txt
+portable-pty 0.9.0 | declared: MIT | selected: MIT | https://github.com/wezterm/wezterm | licenses/191c46fcf52061382b1c51a7.txt
+postscript 0.14.1 | declared: Apache-2.0/MIT | selected: MIT | https://github.com/bodoni/postscript | licenses/7887d2aceab31d91abc135a3.txt
+potential_utf 0.1.6 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+ppv-lite86 0.2.21 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/cryptocorrosion/cryptocorrosion | licenses/0218327e7a480793ffdd4eb7.txt, licenses/4cada0bd02ea3692eee6f164.txt
+proc-macro2 1.0.107 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/proc-macro2 | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+qrcodegen 1.8.0 | declared: MIT | selected: MIT | https://github.com/nayuki/QR-Code-generator | licenses/29dd69709492b2f774fc322f.txt
+quinn 0.11.12 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/quinn-rs/quinn | licenses/c71d239df91726fc519c6eb7.txt, licenses/4b2d0aca6789fa39e03d6738.txt
+quinn-proto 0.11.19 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/quinn-rs/quinn | licenses/c71d239df91726fc519c6eb7.txt, licenses/4b2d0aca6789fa39e03d6738.txt
+quinn-udp 0.5.16 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/quinn-rs/quinn | licenses/c71d239df91726fc519c6eb7.txt, licenses/4b2d0aca6789fa39e03d6738.txt
+quote 1.0.47 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/quote | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+r-efi 5.3.0 | declared: MIT OR Apache-2.0 OR LGPL-2.1-or-later | selected: MIT | https://github.com/r-efi/r-efi | licenses/ff92bed461f50338dd703a9b.txt
+r-efi 6.0.0 | declared: MIT OR Apache-2.0 OR LGPL-2.1-or-later | selected: MIT | https://github.com/r-efi/r-efi | licenses/d027e91dbc9cdbb2f1190068.txt
+rand 0.10.3 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/rand | licenses/90eb64f0279b0d9432accfa6.txt, licenses/35242e7a83f69875e6edeff0.txt, licenses/209fbbe0ad52d9235e37badf.txt
+rand 0.9.5 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/rand | licenses/90eb64f0279b0d9432accfa6.txt, licenses/35242e7a83f69875e6edeff0.txt, licenses/209fbbe0ad52d9235e37badf.txt
+rand_chacha 0.9.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/rand | licenses/90eb64f0279b0d9432accfa6.txt, licenses/35242e7a83f69875e6edeff0.txt, licenses/209fbbe0ad52d9235e37badf.txt
+rand_core 0.10.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/rand_core | licenses/92b81db30f7ab6d693e0af56.txt, licenses/6df43f6f4b5d4587f3d8d71e.txt, licenses/8b6e9feec03e7c9a5facb268.txt
+rand_core 0.9.5 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/rand | licenses/90eb64f0279b0d9432accfa6.txt, licenses/6df43f6f4b5d4587f3d8d71e.txt, licenses/209fbbe0ad52d9235e37badf.txt
+rand_pcg 0.10.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-random/rngs | licenses/90eb64f0279b0d9432accfa6.txt, licenses/6df43f6f4b5d4587f3d8d71e.txt, licenses/2234e3cefee876aeb686ad89.txt
+rangemap 1.8.0 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/jeffparsons/rangemap | licenses/1c7745cc26c7294bc9dbc883.txt, licenses/29a4c3823ee29ee5a97c1455.txt
+redox_syscall 0.5.18 | declared: MIT | selected: MIT | https://gitlab.redox-os.org/redox-os/syscall | licenses/efcfee7981ff72431fffb069.txt
+regex 1.13.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/regex | licenses/a60eea817514531668d7e007.txt, licenses/6485b8ed310d3f0340bf1ad1.txt
+regex-automata 0.4.18 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/regex | licenses/a60eea817514531668d7e007.txt, licenses/6485b8ed310d3f0340bf1ad1.txt
+regex-syntax 0.8.11 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/regex | licenses/a60eea817514531668d7e007.txt, licenses/6485b8ed310d3f0340bf1ad1.txt, licenses/74db5baf44a41b1000312c67.txt
+reqwest 0.12.28 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/seanmonstar/reqwest | licenses/751963a8b88c0e3a9f27e989.txt, licenses/47d4e1803702728e03d30f8a.txt
+ring 0.17.14 | declared: Apache-2.0 AND ISC | selected: Apache-2.0 AND ISC | https://github.com/briansmith/ring | licenses/b3d734001a94efff3579978d.txt, licenses/005fc765ddc5115da796cca9.txt, licenses/f025ccfb7dfb6bdfedc75ca0.txt, licenses/a60eea817514531668d7e007.txt, licenses/6ee2ed6c77710de911761acd.txt, licenses/9eacbcb81be660840c714a56.txt
+rustc-hash 2.1.3 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/rust-lang/rustc-hash | licenses/95bd3988beee069fa2848f64.txt, licenses/30fefc3a7d6a004154185829.txt
+rustix 1.1.5 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/bytecodealliance/rustix | licenses/377c2e7c53250cc5905c0b05.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+rustix-linux-procfs 0.1.1 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/sunfishcode/rustix-linux-procfs | licenses/d415a86ccfd794129666247c.txt, licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+rustls 0.23.46 | declared: Apache-2.0 OR ISC OR MIT | selected: MIT | https://github.com/rustls/rustls | licenses/a60eea817514531668d7e007.txt, licenses/7cfafc877eccc46c0e346ccb.txt, licenses/709e3175b4212f7b13aa9397.txt
+rustls-pki-types 1.15.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rustls/pki-types | licenses/45fd05c4865e7c350b98ad7a.txt, licenses/9117d922e667125508dde62b.txt
+rustls-webpki 0.103.15 | declared: ISC | selected: ISC | https://github.com/rustls/webpki | licenses/5b698ca13897be3afdb71742.txt
+rustversion 1.0.23 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/rustversion | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+ryu 1.0.23 | declared: Apache-2.0 OR BSL-1.0 | selected: Apache-2.0 | https://github.com/dtolnay/ryu | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/c9bff75738922193e67fa726.txt
+scopeguard 1.2.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/bluss/scopeguard | licenses/a60eea817514531668d7e007.txt, licenses/fb77f0a9c53e473abe5103c8.txt
+serde 1.0.229 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/serde-rs/serde | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+serde_core 1.0.229 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/serde-rs/serde | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+serde_derive 1.0.229 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/serde-rs/serde | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+serde_json 1.0.154 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/serde-rs/json | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+serde_path_to_error 0.1.20 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/path-to-error | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+serde_urlencoded 0.7.1 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/nox/serde_urlencoded | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/b9eb266294324f672cbe945f.txt
+serial2 0.2.38 | declared: BSD-2-Clause OR Apache-2.0 | selected: Apache-2.0 | https://github.com/de-vri-es/serial2-rs | licenses/da4d60bfcfd15870aa69e0d0.txt, licenses/8db3a8bca21e298fa56df512.txt
+sha1 0.10.7 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/hashes | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/b4eb00df6e2a4d22518fcaa6.txt
+sha2 0.10.9 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/RustCrypto/hashes | licenses/a9040321c3712d8fd0b09cf5.txt, licenses/b4eb00df6e2a4d22518fcaa6.txt
+shared_library 0.1.9 | declared: Apache-2.0/MIT | selected: MIT | https://github.com/tomaka/shared_library/ | licenses/c144680885b29e4719e2a51f.txt, licenses/1c07d19ccbe2578665ab7d8c.txt
+shell-words 1.1.1 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/tmiasko/shell-words | licenses/848d7bf14c618c39f1e29fca.txt, licenses/f76b7831ee8f42d3ac389191.txt
+shlex 2.0.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/comex/rust-shlex | licenses/553fffcd9b1cb158bc3e9edc.txt, licenses/4455bf75a91154108304cb28.txt
+signal-hook-registry 1.4.8 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/vorner/signal-hook | licenses/a60eea817514531668d7e007.txt, licenses/503558bfefe66ca15e4e3f79.txt
+simd-adler32 0.3.10 | declared: MIT | selected: MIT | https://github.com/mcountryman/simd-adler32 | licenses/42a35170233e83e18856792e.txt
+simdutf8 0.1.5 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rusticstuff/simdutf8 | licenses/0cec06e0e55fbc3dc5cee4fc.txt, licenses/1847e0e0698142ed4347c144.txt
+slab 0.4.12 | declared: MIT | selected: MIT | https://github.com/tokio-rs/slab | licenses/8ce0830173fdac609dfb4ea6.txt
+smallvec 1.16.3 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/servo/rust-smallvec | licenses/a60eea817514531668d7e007.txt, licenses/0b28172679e0009b655da427.txt
+socket2 0.6.5 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rust-lang/socket2 | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+spin 0.9.9 | declared: MIT | selected: MIT | https://github.com/mvdnes/spin-rs.git | licenses/6ac8711fb340c62ce0a4ecd4.txt
+sqlx 0.9.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/launchbadge/sqlx | licenses/c8f5453612253e8ea8bad241.txt, licenses/5abbdd842310c8f1650fcde3.txt
+sqlx-core 0.9.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/launchbadge/sqlx | licenses/c8f5453612253e8ea8bad241.txt, licenses/5abbdd842310c8f1650fcde3.txt
+sqlx-macros 0.9.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/launchbadge/sqlx | licenses/c8f5453612253e8ea8bad241.txt, licenses/5abbdd842310c8f1650fcde3.txt
+sqlx-macros-core 0.9.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/launchbadge/sqlx | licenses/c8f5453612253e8ea8bad241.txt, licenses/5abbdd842310c8f1650fcde3.txt
+sqlx-sqlite 0.9.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/launchbadge/sqlx | licenses/c8f5453612253e8ea8bad241.txt, licenses/5abbdd842310c8f1650fcde3.txt
+stable_deref_trait 1.2.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/storyyeller/stable_deref_trait | licenses/a60eea817514531668d7e007.txt, licenses/5e05b024f653a5ce199e77cb.txt
+stringprep 0.1.5 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/sfackler/rust-stringprep | licenses/c6596eb7be8581c18be736c8.txt, licenses/a07450fd4496cb8b58466e6d.txt
+subtle 2.6.1 | declared: BSD-3-Clause | selected: BSD-3-Clause | https://github.com/dalek-cryptography/subtle | licenses/d1fc1bc0d155df60b2e7705b.txt
+syn 2.0.119 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/syn | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+syn 3.0.9 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/syn | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+sync_wrapper 1.0.2 | declared: Apache-2.0 | selected: Apache-2.0 | https://github.com/Actyx/sync_wrapper | licenses/0d542e0c8804e39aa7f37eb0.txt
+synstructure 0.14.0 | declared: MIT | selected: MIT | https://github.com/mystor/synstructure | licenses/219920e865eee70b7dcfc948.txt
+thiserror 1.0.69 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/thiserror | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+thiserror 2.0.21 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/thiserror | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+thiserror-impl 1.0.69 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/thiserror | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+thiserror-impl 2.0.21 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/dtolnay/thiserror | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+tinystr 0.8.4 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+tinyvec 1.13.3 | declared: Zlib OR Apache-2.0 OR MIT | selected: MIT | https://github.com/Lokathor/tinyvec | licenses/cfc7749b96f63bd31c3c42b5.txt, licenses/fd80a26fbb3f644af1fa9941.txt, licenses/84b34dd7608f7fb9b17bd588.txt
+tokio 1.53.3 | declared: MIT | selected: MIT | https://github.com/tokio-rs/tokio | licenses/253cd04c6714889df2d32f3f.txt
+tokio-macros 2.7.2 | declared: MIT | selected: MIT | https://github.com/tokio-rs/tokio | licenses/0b83dc40cba89b9922bb84b0.txt
+tokio-rustls 0.26.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/rustls/tokio-rustls | licenses/cc117d90b498b32b11a886f2.txt, licenses/e20fa2b8e0a2565f24a792b9.txt
+tokio-stream 0.1.19 | declared: MIT | selected: MIT | https://github.com/tokio-rs/tokio | licenses/253cd04c6714889df2d32f3f.txt
+tokio-tungstenite 0.29.0 | declared: MIT | selected: MIT | https://github.com/snapview/tokio-tungstenite | licenses/fdd55e2b2da854b0fbdc1e60.txt
+tower 0.5.3 | declared: MIT | selected: MIT | https://github.com/tower-rs/tower | licenses/4249c8e6c5ebb85f97c77e64.txt
+tower-http 0.6.11 | declared: MIT | selected: MIT | https://github.com/tower-rs/tower-http | licenses/5049cf464977eff4b4fcfa79.txt
+tower-layer 0.3.3 | declared: MIT | selected: MIT | https://github.com/tower-rs/tower | licenses/4249c8e6c5ebb85f97c77e64.txt
+tower-service 0.3.3 | declared: MIT | selected: MIT | https://github.com/tower-rs/tower | licenses/4249c8e6c5ebb85f97c77e64.txt
+tracing 0.1.44 | declared: MIT | selected: MIT | https://github.com/tokio-rs/tracing | licenses/898b1ae9821e98daf8964c8d.txt
+tracing-attributes 0.1.31 | declared: MIT | selected: MIT | https://github.com/tokio-rs/tracing | licenses/898b1ae9821e98daf8964c8d.txt
+tracing-core 0.1.36 | declared: MIT | selected: MIT | https://github.com/tokio-rs/tracing | licenses/898b1ae9821e98daf8964c8d.txt, licenses/58545fed1565e42d687aecec.txt
+try-lock 0.2.5 | declared: MIT | selected: MIT | https://github.com/seanmonstar/try-lock | licenses/c816a0749cdc6bf062a5111c.txt
+ttf-parser 0.25.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/harfbuzz/ttf-parser | licenses/a60eea817514531668d7e007.txt, licenses/f3c9fe731c701ed77fd5fbaa.txt, licenses/58d1e17ffe5109a7ae296caa.txt
+tungstenite 0.29.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/snapview/tungstenite-rs | licenses/a60eea817514531668d7e007.txt, licenses/7fea0ee51a4ca5d5cea74641.txt
+type1-encoding-parser 0.1.1 | declared: MIT | selected: MIT | https://github.com/jrmuizel/type1-encoding-parser | licenses/6a6c7c048efce8b428e5dcd4.txt
+typed-path 0.12.4 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/chipsenkbeil/typed-path | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt
+typenum 1.20.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/paholg/typenum | licenses/db11fec9946737df39ca3898.txt, licenses/516b24e051bf5630880ebbd5.txt, licenses/a825bd853ab71619a4923d7b.txt
+unicode-bidi 0.3.18 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/servo/unicode-bidi | licenses/1ff3a7c8519b29544bb28ba9.txt, licenses/edb20b474f6cbd4f4db066b5.txt, licenses/a60eea817514531668d7e007.txt, licenses/7b63ecd5f1902af1b6372994.txt
+unicode-ident 1.0.27 | declared: (MIT OR Apache-2.0) AND Unicode-3.0 | selected: MIT AND Unicode-3.0 | https://github.com/dtolnay/unicode-ident | licenses/62c7a1e35f56406896d7aa7c.txt, licenses/23f18e03dc49df91622fe2a7.txt, licenses/f7db81051789b729fea528a6.txt
+unicode-normalization 0.1.26 | declared: (MIT OR Apache-2.0) AND Unicode-3.0 | selected: MIT AND Unicode-3.0 | https://github.com/unicode-rs/unicode-normalization | licenses/23860c2a7b5d96b21569afed.txt, licenses/a60eea817514531668d7e007.txt, licenses/7b63ecd5f1902af1b6372994.txt, licenses/f7db81051789b729fea528a6.txt
+unicode-properties 0.1.4 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/unicode-rs/unicode-properties | licenses/23860c2a7b5d96b21569afed.txt, licenses/a60eea817514531668d7e007.txt, licenses/7b63ecd5f1902af1b6372994.txt
+untrusted 0.9.0 | declared: ISC | selected: ISC | https://github.com/briansmith/untrusted | licenses/7abd9b6960dcf7d4d0a48606.txt
+url 2.5.8 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/servo/rust-url | licenses/a60eea817514531668d7e007.txt, licenses/b38f11f6096706e6de553dab.txt
+utf8_iter 1.0.4 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/hsivonen/utf8_iter | licenses/c30152c94a6d75e021adbc52.txt, licenses/cfc7749b96f63bd31c3c42b5.txt, licenses/3fa4ca83dcc9237839b1bdeb.txt
+uuid 1.28.0 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/uuid-rs/uuid | licenses/a60eea817514531668d7e007.txt, licenses/436bc5a105d8e57dcd877873.txt
+vcpkg 0.2.15 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/mcgoo/vcpkg-rs | licenses/3708458dee7f359ac6c9c555.txt, licenses/ff7d99434986ba68f6575d68.txt
+version_check 0.9.5 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/SergioBenitez/version_check | licenses/a60eea817514531668d7e007.txt, licenses/b7e650f3fce5c53249d1cdc6.txt
+want 0.3.2 | declared: MIT | selected: MIT | https://github.com/seanmonstar/want | licenses/a65f5d0a945d267751344c95.txt
+wasi 0.11.1+wasi-snapshot-preview1 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/bytecodealliance/wasi | licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+wasip2 1.0.4+wasi-0.2.12 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/bytecodealliance/wasi-rs | licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+wasm-bindgen 0.2.129 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/wasm-bindgen/wasm-bindgen | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+wasm-bindgen-futures 0.4.79 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+wasm-bindgen-macro 0.2.129 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+wasm-bindgen-macro-support 0.2.129 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+wasm-bindgen-shared 0.2.129 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+web-sys 0.3.106 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys | licenses/a60eea817514531668d7e007.txt, licenses/378f5840b258e2779c39418f.txt
+web-time 1.1.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/daxpedda/web-time | licenses/54a744942eb3fa63a74d8d35.txt, licenses/f428305bbf2e70fbd807af0f.txt
+webpki-roots 1.0.9 | declared: CDLA-Permissive-2.0 | selected: CDLA-Permissive-2.0 | https://github.com/rustls/webpki-roots | licenses/e271993808fec50ab29350b3.txt
+weezl 0.1.12 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/image-rs/weezl | licenses/769f80b5bcb42ed0af4e4d2f.txt, licenses/573f5227db835cd30bbdd3ae.txt
+winapi 0.3.9 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/retep998/winapi-rs | licenses/b40930bbcf80744c86c46a12.txt, licenses/ce7bc3499fee93d5022ef430.txt
+winapi-i686-pc-windows-gnu 0.4.0 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/retep998/winapi-rs | licenses/ce7bc3499fee93d5022ef430.txt
+winapi-x86_64-pc-windows-gnu 0.4.0 | declared: MIT/Apache-2.0 | selected: MIT | https://github.com/retep998/winapi-rs | licenses/ce7bc3499fee93d5022ef430.txt
+windows-link 0.2.1 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows-sys 0.52.0 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows-sys 0.61.2 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows-targets 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows_aarch64_gnullvm 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows_aarch64_msvc 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows_i686_gnu 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows_i686_gnullvm 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows_i686_msvc 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows_x86_64_gnu 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows_x86_64_gnullvm 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+windows_x86_64_msvc 0.52.6 | declared: MIT OR Apache-2.0 | selected: MIT | https://github.com/microsoft/windows-rs | licenses/c16f8dcf1a368b83be78d826.txt, licenses/c2cfccb812fe482101a8f045.txt
+winreg 0.10.1 | declared: MIT | selected: MIT | https://github.com/gentoo90/winreg-rs | licenses/ea021d8c6383c84d19c15ce9.txt
+winx 0.36.4 | declared: Apache-2.0 WITH LLVM-exception | selected: Apache-2.0 WITH LLVM-exception | https://github.com/sunfishcode/winx | licenses/268872b9816f90fd8e85db5a.txt
+wit-bindgen 0.57.1 | declared: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | selected: MIT | https://github.com/bytecodealliance/wit-bindgen | licenses/a60eea817514531668d7e007.txt, licenses/268872b9816f90fd8e85db5a.txt, licenses/23f18e03dc49df91622fe2a7.txt
+writeable 0.6.4 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+yoke 0.8.3 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+yoke-derive 0.8.4 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+zerocopy 0.8.63 | declared: BSD-2-Clause OR Apache-2.0 OR MIT | selected: MIT | https://github.com/google/zerocopy | licenses/9d185ac6703c4b0453974c0d.txt, licenses/83c1763356e822adde0a2cae.txt, licenses/1a2f5c12ddc934d58956aa5d.txt
+zerocopy-derive 0.8.63 | declared: BSD-2-Clause OR Apache-2.0 OR MIT | selected: MIT | https://github.com/google/zerocopy | licenses/9d185ac6703c4b0453974c0d.txt, licenses/83c1763356e822adde0a2cae.txt, licenses/1a2f5c12ddc934d58956aa5d.txt
+zerofrom 0.1.8 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+zerofrom-derive 0.1.8 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+zeroize 1.9.1 | declared: Apache-2.0 OR MIT | selected: MIT | https://github.com/RustCrypto/utils | licenses/cfc7749b96f63bd31c3c42b5.txt, licenses/8c7516d4b27b1e495be5e38b.txt
+zerotrie 0.2.5 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+zerovec 0.11.8 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+zerovec-derive 0.11.6 | declared: Unicode-3.0 | selected: Unicode-3.0 | https://github.com/unicode-org/icu4x | licenses/f367c1b8e1aa262435251e44.txt
+zip 9.0.5 | declared: MIT | selected: MIT | https://github.com/zip-rs/zip2 | licenses/58545fed1565e42d687aecec.txt
+zlib-rs 0.6.8 | declared: Zlib | selected: Zlib | https://github.com/trifectatechfoundation/zlib-rs | licenses/e72111c52b7d96ebe25348de.txt
+zmij 1.0.23 | declared: MIT | selected: MIT | https://github.com/dtolnay/zmij | licenses/23f18e03dc49df91622fe2a7.txt
+
+ai-job-search (MIT) Copyright (c) 2026 Mads Lorentzen, https://github.com/MadsLorentzen/ai-job-search @0f6480d, ATS host list, layout and date heuristics, advisory language and permit verdict tiers, per-question answer workflow, application tracking vocabulary, deadline urgency, quiet-application sweep, stage-reached funnel and rejection rate, English recruiter-reply signals and conflict rule, follow-up cadence, interview document-consistency and evidence-first terminal rules, job_key | licenses/accbf0accb87b7b905dd7ee0.txt
+Embedded: @xterm/xterm 5.5.0 and @xterm/addon-fit 0.10.0: MIT; full notices in src/ui/xterm/LICENSE and LICENSE-fit. PINS.json identifies modifications.
+Patch: src/pdf_compat.rs adapts pdf-extract 0.12.1 (MIT); its notice above is retained.
+Development only: playwright 1.59.1 and playwright-core 1.59.1 (Apache-2.0), fsevents 2.3.2 (MIT). package-lock.json pins these; npm distributes their full notices. No npm code ships in the executable.
+External tools: user-installed Chromium/Chrome/Edge, Tailscale and AI CLIs are not bundled; their own terms apply.

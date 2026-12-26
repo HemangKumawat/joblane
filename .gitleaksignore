@@ -1,0 +1,7 @@
+# Verified false positives:
+# - RFC 6455 Sec-WebSocket-Key test vector ("the sample nonce" in base64) in loopback E2E tests
+# - Minified identifier `t.TwoKeyMap=void` in vendored MIT xterm.js 5.5.0
+scripts/phone-e2e.cjs:generic-api-key:144
+scripts/local-e2e.cjs:generic-api-key:349
+scripts/local-e2e.cjs:generic-api-key:373
+src/ui/xterm/xterm.js:generic-api-key:24

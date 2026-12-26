@@ -1,0 +1,15 @@
+# Network checks, kept out of scripts/check.sh.
+[advisories]
+yanked = "deny"
+unmaintained = "all"
+
+[bans]
+# Existing transitive version splits are visible, without a blanket exception list.
+multiple-versions = "warn"
+wildcards = "deny"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []

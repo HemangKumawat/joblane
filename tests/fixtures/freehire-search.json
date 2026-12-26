@@ -1,0 +1,14 @@
+{
+  "data": [
+    {
+      "public_slug": "synthetic-microscopy-role",
+      "title": "Synthetic microscopy role",
+      "company": "Example Lab",
+      "location": "Berlin",
+      "posted_at": null,
+      "url": "https://example.invalid/jobs/123456",
+      "description": "Synthetic fixture only. No real posting."
+    }
+  ],
+  "meta": { "total": 1, "limit": 25, "offset": 0 }
+}

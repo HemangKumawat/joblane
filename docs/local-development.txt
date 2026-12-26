@@ -1,0 +1,73 @@
+# Joblane — local installation
+
+Joblane is a free app you run on your own computer. The UI, Rust PTY, xterm.js, browser control and PDF checks are embedded in one executable. No Node runtime, ttyd, tmux, Docker, sudo, service or cron is needed. Chrome, Edge or Chromium remains a separate user-owned browser.
+
+Release installation (after a maintainer publishes the build artifacts)
+
+This checkout has no published release repository. Replace OWNER/REPO with the maintainer's release repository; these are release-ready command templates, not live download links. Packaging substitutes that repository into both installers. These templates become usable after publication.
+
+Linux x86_64/arm64 and macOS arm64/x86_64:
+  curl -fsSL https://github.com/OWNER/REPO/releases/latest/download/install.sh | sh
+  ~/.local/bin/joblane start
+
+Windows x86_64, in PowerShell or cmd:
+  powershell -ExecutionPolicy ByPass -c "irm https://github.com/OWNER/REPO/releases/latest/download/install.ps1 | iex"
+  & "$env:LOCALAPPDATA/Programs/Joblane/joblane.exe" start
+
+Each installer downloads one matching binary and its SHA-256 manifest over HTTPS, verifies it before atomic replacement, and refuses to update a running installation. Checksums protect against a corrupt or mismatched download; the release repository is trusted. Override JOBLANE_INSTALL_DIR with an absolute directory to choose the location. Installers do not change PATH or start background services. Linux release builds target Ubuntu 22.04/glibc 2.35 or later. Windows needs Windows 10 1809 or later for ConPTY. macOS deployment follows the native GitHub runner target; no older-system compatibility is claimed.
+
+Developers with Rust 1.99+:
+  cargo install --locked --path config
+  joblane start
+
+A checkout convenience command remains: bash scripts/joblane.sh start. It builds the release executable and uses var/local as checkout state. The installed executable uses the per-user data location instead and works from an empty directory. Running joblane without arguments stays in the foreground (Ctrl-C stops it); start launches an owned background process and prints the private launch URL. Reopen that URL after restart because the browser cookie rotates.
+
+Lifecycle (use the full installed path if it is not on PATH):
+  joblane status
+  joblane stop
+  joblane uninstall
+  joblane uninstall --delete-data
+
+Stop authenticates the exact live instance and waits for its state lock to be released. It never kills a process from a saved PID. Uninstall first stops that instance and removes only the executable; saved state and keys stay. The explicit --delete-data option removes this installation's marked state and key directories, including saved terminal login files. It refuses unsafe or unmarked paths. User-created exports, external backups and a separately cached downloaded browser are retained. On Windows the executable is removed by a short-lived PowerShell child after Joblane exits; no service or scheduled task is created.
+
+Saved data and authentication
+
+Installed state defaults to ~/.local/share/joblane/state on Linux (XDG_DATA_HOME is respected), ~/Library/Application Support/joblane/state on macOS, and %LOCALAPPDATA%/joblane/state on Windows. JOBLANE_STATE_DIR selects an absolute alternative. Encryption keys live separately under ~/.config/joblane/<state-path-hash>; JOBLANE_SECRETS_DIR selects an absolute directory outside the installation/state. Keep both when moving or restoring. Unix state/key directories are 0700 and private files 0600. Windows creates private directories and files with a protected owner-only DACL, verifies the owner and every ACE before use, and refuses inherited, broad or reparse-point paths. Existing Windows folders from older versions must be moved into a freshly created private Joblane folder or given the exact protected owner-only ACL before startup. Existing var/local checkouts remain usable through the checkout launcher or an explicit JOBLANE_STATE_DIR.
+
+Local mode binds 127.0.0.1. The private launch URL establishes an HttpOnly SameSite=Strict cookie plus an origin-scoped proof in session storage, then removes the token from the URL. Private APIs require both cookie and proof; the terminal WebSocket carries its proof as an offered subprotocol and selects only tty. A cookie exposed to another localhost port cannot authorize private data or a shell. Static UI files require the cookie; Host/Origin/Fetch Metadata checks still apply. Open the printed launch URL in each new tab and after restart. Same-OS-user processes can read the user's files and token. Multi-account/remote mode uses separate state and explicit TLS settings; it never grants a remote account the owner's native shell. Its terminal/key workers remain Linux-only synthetic test workers.
+
+Terminal and your AI accounts
+
+One shell belongs to the worker, so browser reload/disconnect preserves shell variables and running commands. A bounded 64 KiB output replay stays only in worker memory, never in app logs or backups. Typing exit closes that shell; Reconnect creates a fresh shell and the app stays running. App shutdown stops/reaps its owned shell. Bash history is disabled; Windows PowerShell disables PSReadLine history. CLI tools may save their own credentials in the saved terminal home. Privacy export includes those login files, so keep exports private.
+
+At worker startup, Joblane writes AGENTS.md, CLAUDE.md and GEMINI.md in the saved terminal home only if absent, and never updates existing files. Their evidence-first rules are adapted from https://github.com/MadsLorentzen/ai-job-search @0f6480d (MIT; see NOTICE). User rules, including a custom AGENTS.md present before first start, are preserved.
+
+Applications → Prepare in terminal starts the terminal worker first, then copies the saved or sent cover (sent-cover.txt), answers.txt, facts.txt and interview-brief.md into joblane/applications/<id>/ beneath that home. The interview posting uses the same injection filter as the CV check; remaining source text is still untrusted data. AI-written lines in joblane/facts-to-confirm.md appear in Applications, and only the person's Add to My facts click saves one through the existing profile path. Reads reject linked paths, nonregular files and files over 64 KiB; writes pin directories without following links and replace context files atomically.
+
+These context files and proposed facts are plaintext, unlike encrypted database records. Crypto-shredding keys alone does not erase terminal copies. Application deletion removes its live context folder; account deletion removes the saved terminal home. Export and encrypted backup already include the saved home. Existing exports/backups retain copies until removed or expired, and deleting live data does not erase them.
+
+Use the official Claude Code, Codex or Gemini CLI installation/login instructions inside the terminal with your own subscription, or enter your own API key in AI settings. Joblane does not download CLI wrappers, bundle credentials, supply an operator key, or choose a paid fallback. Saved home .local/bin and the .npm prefix (.npm/bin on Unix, .npm on Windows) plus the owner's PATH are searched. npm global installs (npm install -g) and the npm cache go to that saved .npm folder, so official npm instructions need no sudo; export/backup skip it as reinstallable. On Windows APPDATA/LOCALAPPDATA point into that saved home, and standard system variables (PATHEXT, ComSpec, ProgramFiles and similar) are passed through. The default shell is /bin/bash on Unix and powershell.exe on Windows; JOBLANE_SHELL may select a compatible shell executable.
+
+The default local shell has your OS user's file and network permissions, even though HOME starts in its saved app folder. JOBLANE_SANDBOX=1 on Linux requires /usr/bin/bwrap and fails closed if absent: it mounts only the saved home read/write, system /usr and /etc read-only, fresh /tmp and isolated processes/devices. Network is shared for official CLI login/API use, which also leaves abstract Unix sockets of other local programs reachable. It is filesystem/process isolation, not a network filter or a VM. macOS and Windows have no added filesystem/process sandbox; they run as your OS user. Chromium's own sandbox remains enabled on every platform, with a fresh temporary profile and private CDP pipes, no debug TCP port.
+
+Your installed Chrome/Edge/Chromium is preferred (including absolute CHROMIUM_PATH). If absent, Linux x86_64 first browser use downloads a pinned SHA-256-verified Chrome for Testing headless shell into XDG_DATA_HOME/joblane/browsers. Other platforms require an installed browser. No browser or AI CLI is bundled in the binary.
+
+Application automation remains limited to invented data and owned demo forms. Other destinations produce manual document packs. A person resolves robot checks and explicitly resumes; sending still requires review/approval and a separate Send action. No real application, email or vendor login was performed in verification.
+
+Verification and release preparation
+
+Development tests need Rust 1.99+, Python 3/PyYAML 6.0.3 (workflow dry run), Node 22/Playwright, bubblewrap and OpenSSL. Install test-only Node dependencies with npm ci --ignore-scripts, never plain npm ci: the lock includes an optional dependency with an install hook. package.json must not define scripts or trustedDependencies. Never track node_modules at any depth; the source export excludes them and rejects them if injected into an export. Fetch locked Cargo dependencies once, then run bash scripts/check.sh for formatting, Clippy, Rust tests, installer checks and owned browser/terminal/application/account/local/standalone regressions. Cargo steps run offline; the full browser suite also loads the official reCAPTCHA, hCaptcha and Turnstile test widgets from the internet. Set CHROMIUM_PATH=/usr/bin/google-chrome when using the installed Chrome. tests/install_test.ps1 is an offline PowerShell installer check; it runs automatically when pwsh is on PATH and on the Windows CI runner.
+
+.github/workflows/e2e.yml runs the full check on push and pull requests on Ubuntu 22.04, with bubblewrap and the installed Chrome. Ubuntu 24.04's AppArmor policy can block the unprivileged user namespaces needed by the sandbox regression. GitHub retires the ubuntu-22.04 image on 2027-04-17 (actions/runner-images#14254), so the check job must move to 24.04 with a working sandbox before then; the dependency-review and cargo-deny jobs already run on 24.04. A PR-only dependency-review job checks dependency changes; a separate network job installs cargo-deny 0.20.2 and checks advisories, bans and sources using config/deny.toml. It does not run license checks; the existing generated license-notice gate remains in check.sh. To repeat the network check locally, install outside the checkout with cargo install cargo-deny --version 0.20.2 --locked, then run cargo deny --locked --manifest-path config/Cargo.toml --config config/deny.toml check advisories bans sources. Multiple transitive versions produce warnings; vulnerabilities, unmaintained/yanked crates, wildcards and unapproved sources fail. cargo-deny stays outside check.sh.
+
+.github/workflows/release.yml is manual, build-only, read-only: five native OS/CPU builds, formatting/lint/unit tests, standalone PTY/auth/lifecycle checks, browser smoke on x86_64 and Windows installer checks. python3 scripts/release.py --dry-run --repository OWNER/REPO checks its matrix and every workflow's action SHA pins, read-only permissions and explicit persist-credentials: false checkout setting locally. The former duplicate fast CI job is removed. Run native platform checks before publishing; a cross-compile is not runtime verification. Local dry runs do not prove hosted-runner behavior.
+
+Phone access
+
+Phone access is off by default. Its configured port is reserved at startup for the process lifetime; laptop Settings enables access without rebinding. When off, it returns a fixed script-free 503 page with no cookie or workspace data. A startup port conflict refuses phone enable with an explicit message; stop the other program and restart Joblane. Recommended setup: the user's own `tailscale serve --bg 10443` (tailnet-only, trusted certificate) with JOBLANE_PHONE_ORIGIN=https://<laptop>.<tailnet>.ts.net and JOBLANE_PHONE_BIND=127.0.0.1:10443; without certificate settings the listener is plain HTTP and only a loopback bind is accepted. Advanced setups add JOBLANE_PHONE_TLS_CERT/JOBLANE_PHONE_TLS_KEY (absolute paths) and bind a private LAN/VPN interface; wildcard and public binds are refused at startup. The normal laptop listener stays loopback-only. Pair by one-use two-minute QR, revoke an individual phone in laptop Settings, or turn off to revoke all. Pairings last 30 days and survive app restart, while access remains off until explicitly re-enabled.
+
+When Joblane stops, its phone port is no longer held even if Tailscale Serve keeps forwarding. On laptops with other OS accounts, run tailscale serve reset when stopping Joblane, and re-enable Serve only once Joblane is running with the port reserved.
+
+Open /phone-help in your authenticated workspace for the full embedded guide (source: src/ui/phone-help.txt). It covers the tailscale serve route, same-Wi-Fi trusted DNS-01 certificates, the user's own WireGuard network, certificate renewal and setup trade-offs. Never bypass browser certificate warnings, port-forward, use Funnel or expose a public listener. Serve reference: https://tailscale.com/docs/reference/tailscale-cli/serve. No VPN, relay, network configuration or certificate is provisioned by the app.
+
+The same application list, live human-check canvas, terminal and settings work on phone. Touch input and a text box serve the remote page; xterm uses the phone keyboard with on-screen shell keys. Add to Home Screen / Install app uses a minimal manifest and network-only service worker; no UI or private data is cached. CHROMIUM_PATH=/usr/bin/google-chrome node scripts/phone-e2e.cjs is included in check.sh. Its disposable certificate is trusted by exact certificate/public-key pin in tests only; production setup uses normal browser trust. iPhone 13/Pixel 7 Chromium touch emulation is checked; no physical phone, WebKit, VPN setup or public network exposure was exercised.

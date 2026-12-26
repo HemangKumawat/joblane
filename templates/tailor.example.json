@@ -1,0 +1,38 @@
+{
+  "company": "Example Corp",
+  "role": "Backend Software Engineer",
+  "page_size": "A4",
+  "headline": "Backend Software Engineer — Python, FastAPI, PostgreSQL & Reliable Pipelines",
+  "summary": "Backend engineer with 4 years of hands-on experience shipping FastAPI services, PostgreSQL pipelines, and automated Linux CI workflows.",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "SQL",
+    "Docker",
+    "Linux",
+    "pytest",
+    "CI/CD",
+    "REST APIs"
+  ],
+  "experience_order": [
+    "exp_acme_backend",
+    "exp_sample_student"
+  ],
+  "education_ids": [
+    "edu_msc_cs"
+  ],
+  "project_ids": [
+    "proj_log_indexer"
+  ],
+  "education_first": false,
+  "projects_first": false,
+  "include_languages": true,
+  "answers": [
+    {
+      "question": "What is your notice period?",
+      "answer": "4 weeks.",
+      "max_chars": 200
+    }
+  ]
+}

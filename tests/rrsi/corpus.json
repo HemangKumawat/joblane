@@ -1,0 +1,398 @@
+[
+  {
+    "id": "train-01-single",
+    "split": "train",
+    "layout": "single",
+    "german": false,
+    "pdf_sha256": "37f732c614ae61b134a2cbb3d9754d080d2d3339418f3f1a9620519805c9d5a3",
+    "text": "Alex Example\nalex@example.invalid\n+49 30 2312 5000\nExperience\n2017 - 2022\nSynthetic Laboratory - Python microscopy and documentation\nEducation\n2012 - 2016\nFictional Institute - Physics\nSkills\nPython Rust SQL data analysis and scientific writing",
+    "fields": {
+      "name": "Alex Example",
+      "email": "alex@example.invalid",
+      "phone": "+49 30 2312 5000",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2017 - 2022",
+        "2012 - 2016"
+      ]
+    }
+  },
+  {
+    "id": "train-02-columns",
+    "split": "train",
+    "layout": "columns",
+    "german": false,
+    "pdf_sha256": "370df3f56a448de45761f81ba7b0f977f940ed4dddcb1f98e12b91f665568b71",
+    "text": "Riley Sample\nriley@example.invalid\n+49 30 2312 5001\nExperience\n2018 - 2023\nFictional Robotics - Rust control systems and calibration\nEducation\n2013 - 2017\nInvented College - Computer Science\nSkills\nPython Rust SQL data analysis and scientific writing",
+    "fields": {
+      "name": "Riley Sample",
+      "email": "riley@example.invalid",
+      "phone": "+49 30 2312 5001",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2018 - 2023",
+        "2013 - 2017"
+      ]
+    }
+  },
+  {
+    "id": "train-03-table-de",
+    "split": "train",
+    "layout": "table",
+    "german": true,
+    "pdf_sha256": "1b4617d661e2f1afb90c599a62d59c8c24edebaa0a7d541fd898ba64f6e83a0b",
+    "text": "Lena Müller\nlena@example.invalid\n+49 30 2312 5002\nBerufserfahrung\n2019 - 2024\nBeispielinstitut - Präzision und Größenmessung für Geräte\nAusbildung\n2014 - 2018\nBeispielhochschule - Messtechnik\nKenntnisse\nPräzision Überprüfung Größenmessung für Geräte",
+    "fields": {
+      "name": "Lena Müller",
+      "email": "lena@example.invalid",
+      "phone": "+49 30 2312 5002",
+      "sections": [
+        "Berufserfahrung",
+        "Ausbildung",
+        "Kenntnisse"
+      ],
+      "dates": [
+        "2019 - 2024",
+        "2014 - 2018"
+      ]
+    }
+  },
+  {
+    "id": "train-04-single",
+    "split": "train",
+    "layout": "single",
+    "german": false,
+    "pdf_sha256": "1a198d025890a9975aef67e2eb4a232bdc3e14f588ff34102e724fc24ab8c017",
+    "text": "Sam Fiction\nsam@example.invalid\n+49 30 2312 5003\nExperience\n2020 - 2022\nInvented Analytics - SQL reporting and customer interviews\nEducation\n2015 - 2019\nFictional Institute - Physics\nSkills\nPython Rust SQL data analysis and scientific writing",
+    "fields": {
+      "name": "Sam Fiction",
+      "email": "sam@example.invalid",
+      "phone": "+49 30 2312 5003",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2020 - 2022",
+        "2015 - 2019"
+      ]
+    }
+  },
+  {
+    "id": "train-05-columns",
+    "split": "train",
+    "layout": "columns",
+    "german": false,
+    "pdf_sha256": "2ab14d0c567c92c15050e95a589c0cb1200439916f56ea1b32d6bbc790517302",
+    "text": "Zoë Muster\nzoe@example.invalid\n+49 30 2312 5004\nExperience\n2017 - 2023\nMusteratelier - design systems and accessible websites\nEducation\n2012 - 2016\nInvented College - Computer Science\nSkills\nPython Rust SQL data analysis and scientific writing",
+    "fields": {
+      "name": "Zoë Muster",
+      "email": "zoe@example.invalid",
+      "phone": "+49 30 2312 5004",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2017 - 2023",
+        "2012 - 2016"
+      ]
+    }
+  },
+  {
+    "id": "train-06-table-de",
+    "split": "train",
+    "layout": "table",
+    "german": true,
+    "pdf_sha256": "189413a5fdd1566cceb6d9beb4d1cbc3f80ba75f1869ed359808edbf411bf27d",
+    "text": "Noah Übung\nnoah@example.invalid\n+49 30 2312 5005\nBerufserfahrung\n2018 - 2024\nÜbungslabor - Überprüfung von Messreihen und Qualität\nAusbildung\n2013 - 2017\nBeispielhochschule - Messtechnik\nKenntnisse\nPräzision Überprüfung Größenmessung für Geräte",
+    "fields": {
+      "name": "Noah Übung",
+      "email": "noah@example.invalid",
+      "phone": "+49 30 2312 5005",
+      "sections": [
+        "Berufserfahrung",
+        "Ausbildung",
+        "Kenntnisse"
+      ],
+      "dates": [
+        "2018 - 2024",
+        "2013 - 2017"
+      ]
+    }
+  },
+  {
+    "id": "holdout-01-single",
+    "split": "holdout",
+    "layout": "single",
+    "german": false,
+    "pdf_sha256": "bb9c3b7b66977f7f1667df9d5ad373c242edba6ee45a6eaa32581001ff566316",
+    "text": "Morgan Example\nmorgan@example.invalid\n+49 30 2312 5006\nExperience\n2019 - 2022\nExample Archive - information retrieval and digital curation\nEducation\n2014 - 2018\nFictional Institute - Physics\nSkills\nPython Rust SQL data analysis and scientific writing",
+    "fields": {
+      "name": "Morgan Example",
+      "email": "morgan@example.invalid",
+      "phone": "+49 30 2312 5006",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2019 - 2022",
+        "2014 - 2018"
+      ]
+    }
+  },
+  {
+    "id": "holdout-02-columns",
+    "split": "holdout",
+    "layout": "columns",
+    "german": false,
+    "pdf_sha256": "f9174add9afa10ca0b5863eb04ed1d22eb11a19fa34f2e5ec9aba5fbeb9c151a",
+    "text": "Avery Sample\navery@example.invalid\n+49 30 2312 5007\nExperience\n2020 - 2023\nSample Clinic Research - statistical modelling and R analysis\nEducation\n2015 - 2019\nInvented College - Computer Science\nSkills\nPython Rust SQL data analysis and scientific writing",
+    "fields": {
+      "name": "Avery Sample",
+      "email": "avery@example.invalid",
+      "phone": "+49 30 2312 5007",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2020 - 2023",
+        "2015 - 2019"
+      ]
+    }
+  },
+  {
+    "id": "holdout-03-table-de",
+    "split": "holdout",
+    "layout": "table",
+    "german": true,
+    "pdf_sha256": "3acba026d50095473532aa0da6ce7cd907746e801a6945a77e234f1e59ed28d7",
+    "text": "Jörg Weiß\njoerg@example.invalid\n+49 30 2312 5008\nBerufserfahrung\n2017 - 2024\nFiktive Werkstatt - Schweißprüfung und Wärmeübertragung\nAusbildung\n2012 - 2016\nBeispielhochschule - Messtechnik\nKenntnisse\nPräzision Überprüfung Größenmessung für Geräte",
+    "fields": {
+      "name": "Jörg Weiß",
+      "email": "joerg@example.invalid",
+      "phone": "+49 30 2312 5008",
+      "sections": [
+        "Berufserfahrung",
+        "Ausbildung",
+        "Kenntnisse"
+      ],
+      "dates": [
+        "2017 - 2024",
+        "2012 - 2016"
+      ]
+    }
+  },
+  {
+    "id": "holdout-04-single",
+    "split": "holdout",
+    "layout": "single",
+    "german": false,
+    "pdf_sha256": "b67feaaa3ba27ef11061aeab6cf877b92210162070f83ac8c4a30b427eaacf4c",
+    "text": "Taylor Fiction\ntaylor@example.invalid\n+49 30 2312 5009\nExperience\n2018 - 2022\nFictional Support - Linux operations and incident documentation\nEducation\n2013 - 2017\nFictional Institute - Physics\nSkills\nPython Rust SQL data analysis and scientific writing",
+    "fields": {
+      "name": "Taylor Fiction",
+      "email": "taylor@example.invalid",
+      "phone": "+49 30 2312 5009",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2018 - 2022",
+        "2013 - 2017"
+      ]
+    }
+  },
+  {
+    "id": "holdout-05-columns",
+    "split": "holdout",
+    "layout": "columns",
+    "german": false,
+    "pdf_sha256": "0f4037dd7f379ee343dea884fb5bae538c9ff765946f44ebb04ff1d1bcf2cbab",
+    "text": "Mara Schäfer\nmara@example.invalid\n+49 30 2312 5010\nExperience\n2019 - 2023\nSynthetic Observatory - optics simulation and instrument alignment\nEducation\n2014 - 2018\nInvented College - Computer Science\nSkills\nPython Rust SQL data analysis and scientific writing",
+    "fields": {
+      "name": "Mara Schäfer",
+      "email": "mara@example.invalid",
+      "phone": "+49 30 2312 5010",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2019 - 2023",
+        "2014 - 2018"
+      ]
+    }
+  },
+  {
+    "id": "holdout-06-table-de",
+    "split": "holdout",
+    "layout": "table",
+    "german": true,
+    "pdf_sha256": "400514c0ce68b76ee0e0710cf94678906d19b79b204908688c7f5afc499c9e7b",
+    "text": "Nils Grüße\nnils@example.invalid\n+49 30 2312 5011\nBerufserfahrung\n2020 - 2024\nBeispielmuseum - Führungen und Öffentlichkeitsarbeit\nAusbildung\n2015 - 2019\nBeispielhochschule - Messtechnik\nKenntnisse\nPräzision Überprüfung Größenmessung für Geräte",
+    "fields": {
+      "name": "Nils Grüße",
+      "email": "nils@example.invalid",
+      "phone": "+49 30 2312 5011",
+      "sections": [
+        "Berufserfahrung",
+        "Ausbildung",
+        "Kenntnisse"
+      ],
+      "dates": [
+        "2020 - 2024",
+        "2015 - 2019"
+      ]
+    }
+  },
+  {
+    "id": "train-07-form",
+    "split": "train",
+    "layout": "form",
+    "german": false,
+    "pdf_sha256": "a893460c091ce89bcbb7b37c977f325432371ca47e9f6c9b23c1ffc75ce34044",
+    "text": "Robin Fiction\nrobin@example.invalid\n+49 (0) 30 1234 5678\nExperience\n2022 - 2025\nResearch assistant at Example Laboratory\nPython microscopy and documentation\nEducation\n2020 - 2022\nMSc Synthetic Science\nSkills\nPython microscopy documentation teamwork",
+    "fields": {
+      "name": "Robin Fiction",
+      "email": "robin@example.invalid",
+      "phone": "+49 (0) 30 1234 5678",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2022 - 2025",
+        "2020 - 2022"
+      ]
+    }
+  },
+  {
+    "id": "train-08-quotes",
+    "split": "train",
+    "layout": "quotes",
+    "german": false,
+    "pdf_sha256": "3272e04663a1cbf8f244814d5e3673f8ce78f3f6ecfd6e45dacf9ac26098614e",
+    "text": "Robin Fiction\nrobin@example.invalid\n+49 (0) 30 1234 5678\nExperience\n2022 - 2025\nResearch assistant at Example Laboratory\nPython microscopy and documentation\nEducation\n2020 - 2022\nMSc Synthetic Science\nSkills\nPython microscopy documentation teamwork",
+    "fields": {
+      "name": "Robin Fiction",
+      "email": "robin@example.invalid",
+      "phone": "+49 (0) 30 1234 5678",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2022 - 2025",
+        "2020 - 2022"
+      ]
+    }
+  },
+  {
+    "id": "train-09-inherited",
+    "split": "train",
+    "layout": "inherited",
+    "german": false,
+    "pdf_sha256": "1562255b1309a49ba1a864b614dff4a9788b424d495e8cd957fdfdd6953d871f",
+    "text": "Robin Fiction\nrobin@example.invalid\n+49 (0) 30 1234 5678\nExperience\n2022 - 2025\nResearch assistant at Example Laboratory\nPython microscopy and documentation\nEducation\n2020 - 2022\nMSc Synthetic Science\nSkills\nPython microscopy documentation teamwork",
+    "fields": {
+      "name": "Robin Fiction",
+      "email": "robin@example.invalid",
+      "phone": "+49 (0) 30 1234 5678",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2022 - 2025",
+        "2020 - 2022"
+      ]
+    }
+  },
+  {
+    "id": "holdout-07-form",
+    "split": "holdout",
+    "layout": "form",
+    "german": false,
+    "pdf_sha256": "e9ad9590be213a902834baad1fd76b9175602183715482118b7bccd166d7d5c5",
+    "text": "Casey Invented\ncasey@example.invalid\n+49 (0) 30 1234 5678\nExperience\n2022 - 2025\nResearch assistant at Example Laboratory\nPython microscopy and documentation\nEducation\n2020 - 2022\nMSc Synthetic Science\nSkills\nPython microscopy documentation teamwork",
+    "fields": {
+      "name": "Casey Invented",
+      "email": "casey@example.invalid",
+      "phone": "+49 (0) 30 1234 5678",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2022 - 2025",
+        "2020 - 2022"
+      ]
+    }
+  },
+  {
+    "id": "holdout-08-quotes",
+    "split": "holdout",
+    "layout": "quotes",
+    "german": false,
+    "pdf_sha256": "b6ff0ed0cd4029c5cc9803ae99f219dcaf8290aa31b880e4d1fe92819e2e8edb",
+    "text": "Casey Invented\ncasey@example.invalid\n+49 (0) 30 1234 5678\nExperience\n2022 - 2025\nResearch assistant at Example Laboratory\nPython microscopy and documentation\nEducation\n2020 - 2022\nMSc Synthetic Science\nSkills\nPython microscopy documentation teamwork",
+    "fields": {
+      "name": "Casey Invented",
+      "email": "casey@example.invalid",
+      "phone": "+49 (0) 30 1234 5678",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2022 - 2025",
+        "2020 - 2022"
+      ]
+    }
+  },
+  {
+    "id": "holdout-09-inherited",
+    "split": "holdout",
+    "layout": "inherited",
+    "german": false,
+    "pdf_sha256": "3c42007ca6ffa1c3c4367ca3cfd860a2166c84a54f90fadb352bf289ba6ae285",
+    "text": "Casey Invented\ncasey@example.invalid\n+49 (0) 30 1234 5678\nExperience\n2022 - 2025\nResearch assistant at Example Laboratory\nPython microscopy and documentation\nEducation\n2020 - 2022\nMSc Synthetic Science\nSkills\nPython microscopy documentation teamwork",
+    "fields": {
+      "name": "Casey Invented",
+      "email": "casey@example.invalid",
+      "phone": "+49 (0) 30 1234 5678",
+      "sections": [
+        "Experience",
+        "Education",
+        "Skills"
+      ],
+      "dates": [
+        "2022 - 2025",
+        "2020 - 2022"
+      ]
+    }
+  }
+]

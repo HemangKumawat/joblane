@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "contact": {
+    "name": "Alex Rivera",
+    "email": "alex.rivera@example.invalid",
+    "phone": "+49 30 5550 1234",
+    "location": "Berlin, Germany",
+    "linkedin": "https://linkedin.com/in/alex-rivera-example",
+    "github": "https://github.com/alex-rivera-example",
+    "website": ""
+  },
+  "headline": "Software & Data Engineer (Python, SQL, Distributed Systems)",
+  "summary": "Engineer with 4 years of production experience building data pipelines, backend APIs, and automated testing suites in Python and SQL. Focused on reliable, observable systems and clear technical documentation.",
+  "work_authorization": {
+    "regions": ["EU/Germany"],
+    "sponsorship_needed": false,
+    "notice_period": "4 weeks",
+    "notes": "Replace with your real work-authorization status and availability."
+  },
+  "languages": [
+    {"name": "English", "level": "C1"},
+    {"name": "German", "level": "B1"}
+  ],
+  "verified_skills": [
+    "Python",
+    "SQL",
+    "PostgreSQL",
+    "FastAPI",
+    "Docker",
+    "Linux",
+    "Git",
+    "pytest",
+    "CI/CD",
+    "REST APIs"
+  ],
+  "experience": [
+    {
+      "id": "exp_acme_backend",
+      "org": "Example Analytics GmbH",
+      "title": "Backend Engineer",
+      "location": "Berlin, Germany",
+      "start": "2023-03",
+      "end": "Present",
+      "bullets": [
+        "Built and maintained FastAPI services and PostgreSQL ingestion pipelines processing 1.2M daily events.",
+        "Cut CI test runtime by 42% by parallelizing pytest suites and replacing flaky integration fixtures.",
+        "Authored runbooks and automated schema-migration checks used by a 6-engineer team."
+      ]
+    },
+    {
+      "id": "exp_sample_student",
+      "org": "Sample Cloud Systems",
+      "title": "Working Student — QA & Data Engineering",
+      "location": "Berlin, Germany",
+      "start": "2021-06",
+      "end": "2023-02",
+      "bullets": [
+        "Wrote Python ETL validation scripts and SQL reconciliation checks for weekly billing exports.",
+        "Automated regression checks in GitHub Actions across Linux Docker containers."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu_msc_cs",
+      "org": "Example Technical University",
+      "title": "M.Sc. Computer Science",
+      "location": "Berlin, Germany",
+      "start": "2021",
+      "end": "2023",
+      "bullets": [
+        "Thesis: Deterministic Pipeline Verification for Reproducible Data Workflows."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_log_indexer",
+      "org": "Open Source",
+      "title": "FastLog — Local Structured Log Indexer",
+      "location": "GitHub",
+      "start": "2024",
+      "end": "2025",
+      "bullets": [
+        "Built a local Python + SQLite FTS5 tool indexing 500k JSONL log lines in under 2 seconds."
+      ]
+    }
+  ]
+}

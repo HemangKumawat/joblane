@@ -1,0 +1,26 @@
+{
+  "feeds": {
+    "arbeitnow": true,
+    "arbeitnow_pages": 2,
+    "bundesagentur": {
+      "enabled": false,
+      "queries": [
+        "Software Engineer",
+        "Data Engineer"
+      ]
+    }
+  },
+  "boards": {
+    "greenhouse": [],
+    "lever": [],
+    "ashby": [],
+    "personio": [],
+    "smartrecruiters": [],
+    "recruitee": [],
+    "teamtailor": [],
+    "breezy": [],
+    "bamboohr": [],
+    "softgarden": [],
+    "onlyfy": []
+  }
+}

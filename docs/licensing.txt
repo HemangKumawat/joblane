@@ -1,0 +1,55 @@
+License decision
+
+MIT is recommended and applied to Joblane's own code: it allows free use,
+modification and redistribution with attribution. The 275 Cargo.lock crates
+have permissive license paths; no GPL/AGPL-only dependency is included. MIT is
+selected where offered. Apache-only, ISC, Zlib, BSD, Unicode, LLVM-exception
+and CDLA-Permissive terms, and all mandatory AND clauses, are retained.
+This choice does not relicense third-party work. See LICENSE and NOTICE.
+
+Audit source: cargo metadata --offline --locked includes every lock entry,
+including build and platform-only crates. scripts/license-notices.py fails on
+unknown expressions or missing notices. It saves original packaged LICENSE,
+COPYRIGHT, COPYING, NOTICE and AUTHORS files in content-addressed chunks.
+Some MIT crates (the three Jeff Muizelaar parser crates) omit a license file
+from their tarballs; their MIT declarations and package-author attribution
+are preserved with the full standard MIT text. QR-Code-generator's complete
+MIT header is copied from its source. winapi import libraries use the MIT
+notice from the same upstream winapi-rs package. r-efi's AUTHORS file retains
+its MIT grant and attribution. Packaged crate source remains unmodified.
+
+The input-side pdf-extract compatibility adaptation is src/pdf_compat.rs;
+its upstream MIT notice is retained with the other dependency notices.
+xterm and addon-fit retain their MIT files and source headers; PINS.json
+records the only asset edits. The RRSI evaluator is original local code;
+its upstream URL is a research reference, not copied/vendored code.
+
+The ATS host classifier, page-layout thresholds, date-dash heuristics and
+advisory language/permit verdict tiers, per-question answer workflow and
+application tracking vocabulary, deadline urgency, quiet-application sweep,
+stage-reached funnel and rejection rate, English recruiter-reply signals and
+conflict rule, follow-up cadence, interview document-consistency and evidence-first terminal rules
+are adapted from ai-job-search (MIT). German reply phrases are
+original. Upstream attribution:
+Copyright (c) 2026 Mads Lorentzen,
+https://github.com/MadsLorentzen/ai-job-search @0f6480d. This attribution also
+covers the job_key port. These are adaptations into Joblane, not changes
+to the upstream repository.
+The generated inventory retains the full MIT notice and embeds it in the binary.
+
+src/job_key.rs ports tools/job_key.py's slugify, capped SHA-1 suffixes,
+Unicode company/title fallbacks and canonical-key check, with tests adapted
+from tests/test_job_key.py (CompanyFallbackCLI uses direct function calls;
+audit and legacy-shape tests are excluded). It uses the same upstream MIT
+notice above. Rust lowercase replaces Python casefold, so lossy company hashes
+differ for names with sharp s, final sigma and the other casefold-only letters;
+URL portal ids are ASCII digits only, so every key stays canonical. Both
+differences are documented and tested in the module.
+
+Development-only npm packages are not part of the executable. Their licenses
+are pinned in package-lock.json and included in the npm package distributions.
+Browsers, Tailscale and AI CLIs are separate user-installed programs; Joblane
+does not redistribute them. Their terms continue to apply to their use.
+
+Licensing reference: https://choosealicense.com/licenses/mit/
+Redistribution notices: https://www.apache.org/licenses/LICENSE-2.0#redistribution

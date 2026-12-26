@@ -1,0 +1,63 @@
+# Candidate search & fit-scoring rules (copied to local/search.yaml by `python3 -m pipeline init`).
+# Every rule below is generic — ask your AI agent to customize it for your actual target roles.
+
+# Keywords rewarded in job titles (case-insensitive, accent-normalized).
+target_roles:
+  - "software engineer"
+  - "backend engineer"
+  - "data engineer"
+  - "python developer"
+  - "qa engineer"
+
+# Optional: uncomment to restrict strictly to specific contract levels (e.g. working student / intern).
+# require_any_title_keywords:
+#   - "werkstudent"
+#   - "working student"
+#   - "intern"
+
+# Hard title exclusions: any matching job is dropped immediately.
+exclude_title_keywords:
+  - "sales"
+  - "account executive"
+  - "recruiter"
+  - "business development"
+  - "legal counsel"
+  - "principal"
+  - "director"
+  - "vp "
+
+# Extra domain or stack terms rewarded when found in the title or job description.
+bonus_keywords:
+  - "fastapi"
+  - "postgresql"
+  - "docker"
+  - "linux"
+  - "automation"
+
+# Soft penalties (-10 points each) without hard-vetoing.
+penalty_keywords:
+  - "unpaid"
+  - "commission only"
+
+locations:
+  preferred:
+    - "Berlin"
+    - "Munich"
+    - "Hamburg"
+  countries:
+    - "Germany"
+    - "Austria"
+    - "Switzerland"
+    - "Netherlands"
+  remote_ok: true
+  # Set strict_location: true to drop roles outside preferred cities, countries, or remote.
+  strict_location: false
+
+# Companies to skip completely.
+exclude_companies: []
+
+# Skip companies you already applied to within the last N days (reads local/applications.jsonl).
+company_cooldown_days: 30
+
+# Minimum score threshold (0-100 scale) to enter the shortlist.
+min_score: 18

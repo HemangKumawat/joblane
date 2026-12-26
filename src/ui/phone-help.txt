@@ -1,0 +1,41 @@
+Phone access
+
+Phone access is optional and OFF on every start. With phone configuration set, Joblane reserves the phone port at startup for its entire process lifetime, in both TLS and loopback modes. When access is off it serves only a fixed 503 page with no script, cookie or workspace data. If another program already holds that port at startup, phone access cannot be enabled until you stop that program and restart Joblane. The normal laptop listener remains 127.0.0.1 and keeps its launch-token authentication. Set up a private HTTPS address once (below), start Joblane with it, then open laptop Settings and press Turn on phone access. Press Pair a phone and scan the QR with your own phone camera. Confirm the phone name and access on the phone. A QR lasts two minutes, works once, and replaces any previous QR. Never share its link or screenshot. Pairing does not transmit the laptop launch token.
+
+Each phone receives its own Secure, HttpOnly, SameSite=Strict, host-only cookie, valid for 30 days, plus an independent proof in that exact HTTPS origin's local storage. Private APIs and terminal WebSockets require both, so a cookie exposed on another HTTPS port cannot authorize access. The token/proof digests and encrypted phone name/expiry are saved locally; raw session tokens, proofs and QR secrets are not saved on the laptop. Clearing browser storage, changing the phone address, or upgrading an older cookie-only pairing requires pairing again. Pairing survives app restart, but access resumes only after you explicitly turn on phone access again on the laptop. Laptop Settings lists each phone with Revoke. Revoke also disconnects an open terminal viewer without stopping the laptop's shared shell. Turn off and revoke all phones removes every pairing and returns to the fixed 503 page while keeping the port reserved. Deleted/restored accounts do not restore paired credentials: backup snapshots exclude the phones table. Every phone uses your one local workspace and OS permissions, so pair only phones you control.
+
+Recommended: your own Tailscale with tailscale serve (home Wi-Fi and away, no certificate files):
+
+1. Install the open-source Tailscale app on the laptop and the phone and sign in to both with your own account. Joblane does not bundle, install or start it.
+2. On the laptop run once:
+     tailscale serve --bg 10443
+   If it asks, open the link it prints to turn on HTTPS for your tailnet. It then prints your laptop's private address, for example https://laptop-name.tailnet-name.ts.net/. Only devices signed in to your own tailnet can open it, with a normal trusted certificate and no browser warning. Tailscale Serve keeps forwarding after a reboot. While Joblane is running with phone access off, the reserved port returns the fixed 503 page. When Joblane is not running, the Tailscale address forwards to a port Joblane does not hold; another local OS account could bind it and serve a page at your trusted phone origin. On a laptop with other OS accounts, run tailscale serve reset when you stop Joblane, before opening the phone app again. Re-enable Serve only when Joblane is running and has reserved its port.
+3. Start Joblane with that exact address (set the variables in the environment that starts Joblane):
+     JOBLANE_PHONE_ORIGIN=https://laptop-name.tailnet-name.ts.net
+     JOBLANE_PHONE_BIND=127.0.0.1:10443
+     joblane start
+   No certificate settings: Tailscale holds the certificate and Joblane's phone listener stays on 127.0.0.1, so unencrypted traffic never leaves the laptop. Plain HTTP is refused on any other address.
+4. In laptop Settings press Turn on phone access, then Pair a phone.
+
+To stop sharing, run tailscale serve reset (this also removes any other Serve shares you made). Never use tailscale funnel: it publishes to the whole internet. Trade-offs: you need a Tailscale account; the machine name appears in public certificate logs, so pick a non-sensitive name; if other people share your tailnet, limit its access rules to your own devices. See https://tailscale.com/docs/reference/tailscale-cli/serve and https://github.com/tailscale/tailscale.
+
+Advanced: same Wi-Fi with your own domain certificate:
+
+Use a hostname under a domain you control, a browser-trusted public CA certificate obtained with DNS-01 validation, and private LAN DNS resolving that hostname to the laptop. An ACME client you already use can issue/renew the certificate through your DNS provider without opening any inbound internet port. Browsers cannot silently trust an arbitrary LAN IP certificate. Joblane never creates a self-signed certificate or asks you to bypass a warning. If you administer a private CA already, install its root through your normal device management, not by accepting a browser exception. Publicly trusted certificates disclose the hostname to certificate-transparency logs. Use a non-sensitive hostname.
+
+Example configuration (replace every address/path/hostname with your own):
+  JOBLANE_PHONE_ORIGIN=https://joblane.home.example.com:10443
+  JOBLANE_PHONE_BIND=192.168.1.23:10443
+  JOBLANE_PHONE_TLS_CERT=/absolute/private/path/fullchain.pem
+  JOBLANE_PHONE_TLS_KEY=/absolute/private/path/key.pem
+  joblane start
+
+With certificate files, bind the actual private interface IP (LAN, Tailscale 100.64.0.0/10 or IPv6 ULA), never 0.0.0.0, :: or a public address; bind/origin ports must match. Ports must be >=9999, separate from the laptop/fixture ports. TLS key paths must be absolute and protected as private files by your OS. The same works with a certificate from tailscale cert bound to the laptop's Tailscale IP, or with your own WireGuard VPN and DNS. Certificate files need renewal: turn phone access off, restart with the renewed files, then turn it on again.
+
+The configured listener is reserved at startup; the laptop button enables access without releasing or rebinding the port. Disabling access keeps serving the fixed 503 page until Joblane exits. Never port-forward this listener, use UPnP, enable Funnel or publish a public URL. A router/firewall should allow only your own LAN devices.
+
+On iPhone use Safari Share → Add to Home Screen; on Android use the browser's Install app/Add to Home screen. The installable app uses embedded icons, a manifest and a network-only service worker. It caches no UI, documents, shell output or responses: offline access shows the browser's connection error, and revocation cannot be bypassed through a saved app shell. The first phone pairing page is a tiny standalone bootstrap with no workspace data; /pair and /pair.js are the only public GET resources on an enabled phone listener. The secret is in the URL fragment, immediately removed from history, and POSTed only on confirmation; expired/unpaired devices get no workspace HTML, static asset, API data or WebSocket.
+
+Applications, robot-check canvas, settings and terminal reuse the laptop pages. Touch a remote control; drag on the canvas to scroll. The text box and Send text/Tab/Enter buttons let the phone keyboard type into the remote page. Terminal uses xterm with an explicit phone command box and Send line, plus on-screen Enter, Tab, Ctrl-C and arrow keys. Keep the laptop awake. Phone shell commands can change that laptop's files, just like commands entered there.
+
+Development check: CHROMIUM_PATH=/usr/bin/google-chrome node scripts/phone-e2e.cjs (included in scripts/check.sh). It creates a disposable localhost TLS certificate, trusts only that certificate in Node and only its public-key pin in the test browser, then removes state/keys/certificate. Production instructions never use a TLS exception. Chromium mobile emulation covers an iPhone 13 and Pixel 7 with touch enabled; real iOS/WebKit and physical phones were not exercised. No phone installation or actual network/VPN/certificate setup was performed on this server.

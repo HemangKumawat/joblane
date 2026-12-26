@@ -1,0 +1,80 @@
+name: Full checks and supply chain
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    # 24.04 AppArmor blocks the bubblewrap sandbox; 22.04 is retired on 2027-04-17 (actions/runner-images#14254).
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    env:
+      CARGO_BUILD_JOBS: 2
+      CHROMIUM_PATH: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Install test tools and locked dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes bubblewrap openssl
+          test -x "$CHROMIUM_PATH"
+          rustup toolchain install 1.99.0 --profile minimal --component rustfmt --component clippy
+          rustup default 1.99.0
+          python -m pip install --user PyYAML==6.0.3
+          cargo fetch --locked --manifest-path config/Cargo.toml
+          npm ci --ignore-scripts
+      - name: Full check, including browser and sandbox regressions
+        run: bash scripts/check.sh
+  pipeline-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Install poppler and pipeline test dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes poppler-utils
+          python -m pip install --user PyYAML==6.0.3 pytest==8.3.5
+      - name: Run Python pipeline, ATS X-Ray, QA gate and privacy scan tests
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python -m pytest tests/test_pipeline.py
+          PYTHONDONTWRITEBYTECODE=1 python -m pipeline privacy-scan .
+  dependency-review:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/dependency-review-action@2031cfc080254a8a887f58cffee85186f0e49e48 # v4.9.0
+  cargo-deny:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CARGO_BUILD_JOBS: 2
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Install pinned Rust and cargo-deny
+        run: |
+          rustup toolchain install 1.99.0 --profile minimal
+          rustup default 1.99.0
+          cargo install cargo-deny --version 0.20.2 --locked
+      - name: Check advisories, bans and sources (network required)
+        run: cargo deny --locked --manifest-path config/Cargo.toml --config config/deny.toml check advisories bans sources
